@@ -19,7 +19,7 @@
 
   <p>
     <a href="https://your-live-demo-url.com"><strong>🌐 Live Demo</strong></a> &nbsp;·&nbsp;
-    <a href="https://your-demo-video-url.com"><strong>🎥 Demo Video</strong></a>
+    <a href="https://youtu.be/6hFk6JCqSTk"><strong>🎥 Demo Video</strong></a>
   </p>
 </div>
 
